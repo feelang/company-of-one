@@ -9,16 +9,16 @@
 
 ## 【内容】
 
-- [内容总览](./content/content-overview.md)
+- [内容总览](./content/)
 
 ## 【产品】
 
-- [产品总览](./products/products-overview.md)
+- [产品总览](./products/)
 - [和风云课堂：课程系统](./products/hefengcloud-course-platform.md)
 
 ## 【营销】
 
-- [营销总览](./marketing/social-media-marketing.md)
+- [营销总览](./marketing/)
 - [公众号运营](./marketing/wechat-official-account-marketing.md)
 - [视频号运营](./marketing/wechat-channels-marketing.md)
 - [小红书运营](./marketing/xiaohongshu-marketing.md)
