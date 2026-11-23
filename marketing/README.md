@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | [公众号](./wechat-official-account-marketing.md) | 日本历史文化长文和手绘贴图 | 用持续阅读建立信任，按选题关联专栏或相关产品 |
 | [视频号](./wechat-channels-marketing.md) | 免费 JLPT 语法讲义 | 首发助词、动词付费课程，走通课程交付 |
-| [小红书](./xiaohongshu-marketing.md) | 发完现有 JLPT 语法图片，再试词汇 | 旧笔记继续承接搜索；测试社群和原创电子资料销售 |
+| [小红书](./xiaohongshu-marketing.md) | 发完现有 JLPT 语法图片，再试词汇 | 旧笔记继续承接搜索；测试社群，承接已发布的 [3 项 PDF 商品和 2 项咨询服务](../products/xiaohongshu/) |
 | [B 站](./bilibili-marketing.md) | 读历史学日语、「两分钟日本史」 | 验证原版阅读资料、共读社群和日语专栏入口 |
 | [知乎](./zhihu-marketing.md) | 按主题积累日语和日本史知识 | 将零散知识沉淀为可检索、可持续更新的专栏 |
 

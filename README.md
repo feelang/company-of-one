@@ -15,6 +15,7 @@
 
 - [产品总览](./products/)
 - [和风云课堂：课程系统](./products/hefengcloud-course-platform.md)
+- [小红书商品与服务](./products/xiaohongshu/)
 
 ## 【营销】
 
