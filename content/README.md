@@ -1,7 +1,5 @@
 # everjapan 内容总览
 
-来源：[everjapan / content（Issue #1）](https://github.com/feelang/startup-notes/issues/1)
-
 内容覆盖日语基础、语言技能、日本历史文化和学习方法。每次选题先确定读者要解决的问题，再决定文章、视频或练习的呈现形式。
 
 ## 九个主题
